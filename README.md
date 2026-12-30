@@ -1,4 +1,4 @@
-# Kotlin Target Backend (`targets/kotlin/`)
+# Kotlin Transpiler for [band-wagon](https://github.com/bolotov/band-wagon)
 
 Transpiles Python AST to idiomatic Kotlin code.
 
